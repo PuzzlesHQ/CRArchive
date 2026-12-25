@@ -1,9 +1,25 @@
 {
     "latest": {
-        "alpha": "0.6.8-alpha",
+        "alpha": "0.6.9-alpha",
         "pre_alpha": "0.3.27-pre_alpha"
     },
     "versions": [
+        {
+            "id": "0.6.9-alpha",
+            "type": "release",
+            "phase": "alpha",
+            "releaseTime": 1798213680,
+            "client": {
+                "url": "https://github.com/PuzzlesHQ/CRArchive/releases/download/0.6.9-alpha/cosmic-reach-client-0.6.9-alpha.jar",
+                "sha256": "f4a205a0f985ff665602a3d45128783ba2ed409a3bb7f00022654d8a475b3bb1",
+                "size": 73525196
+            },
+            "server": {
+                "url": "https://github.com/PuzzlesHQ/CRArchive/releases/download/0.6.9-alpha/cosmic-reach-server-0.6.9-alpha.jar",
+                "sha256": "a5d8b65a626cb74a078dfff16d1948791725e5697a6ac743d800310c1e3535c8",
+                "size": 32411263
+            }
+        },
         {
             "id": "0.6.8-alpha",
             "type": "release",
